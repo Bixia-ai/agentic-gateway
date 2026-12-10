@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.bixia/agentic-gateway",
+  "title": "BixIA Agentic Gateway",
+  "description": "Business AI consulting, automation, ROI analysis and intelligent lead engagement.",
+  "websiteUrl": "https://bixia.ai/",
+  "icons": [
+    {
+      "src": "https://bixia.ai/wp-content/uploads/2026/12/Icono-neon-del-gateway-BixIA.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "version": "2.2.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bixia.ai/wp-json/bixia-mcp/v1/mcp"
+    }
+  ]
+}
